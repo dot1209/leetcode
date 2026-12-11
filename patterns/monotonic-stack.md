@@ -4,6 +4,8 @@ Monotonic Stack 是用一個數值單調的 stack 存住**還在等答案的元�
 
 真正的心法是 **pop 的那一刻就是答案定案的那一刻**。不要想「走到 `i` 時，用 stack 算出 `res[i]`」，要反過來想「`i` 把 `j` 彈掉了，所以 `j` 的答案現在確定了」。答案寫進 `res[j]`，對齊自然成立，不需要事後配對——一旦拖到迴圈外再想回頭配對，`(j, i)` 這組對應關係已經不存在了。
 
+這是單趟掃描中替被彈出的索引結算的寫法。也可以從查詢者出發，掃到 `i` 時先 pop 掉不能當邊界的候選，再讀 `top()` 取得 `i` 的邊界。907 的雙向掃描在兩趟都使用這種查法。
+
 ## When to Use
 - 對每個元素問「左／右第一個比它大（小）的元素是誰／在哪／差多遠」→ next greater / next smaller
 - 需要「以某元素為極值，所能延伸的最大區間」→ 邊界 + 寬度類（柱狀圖矩形、子陣列貢獻）
@@ -138,3 +140,9 @@ for (int i = 0; i <= n; i++) {
 - **Trigger:** 「右邊第一個 `prices[j] <= prices[i]`」——題目直接把 next smaller-or-equal element 寫進定義裡
 - **Insight:** 折扣條件在「拿 `prices[i]` 跟 `st.back()` 比大小」的當下就成立了，所以當場 `res[st.back()] -= prices[i]` 再 pop，對齊自動成立
 - **Pitfall:** 答案要在 pop 當下寫入；留在 stack 的元素不打折 → 把 `res` 初始化成 `prices` 就免掉末尾 flush
+
+### [[907] Sum of Subarray Minimums](../problems/monotonic-stack/sum_of_subarray_minimums.md)
+**Complexity:** Time O(n), Space O(n)
+- **Trigger:** 要加總所有子陣列的最小值，可以按元素計算貢獻。
+- **Insight:** 左右各掃一趟，先 pop 再讀 `top()`，找出左側最近的 `< arr[i]` 和右側最近的 `<= arr[i]`。貢獻是 `arr[i] * (i - L) * (R - i)`。
+- **Pitfall:** 僅左側跨過等值，讓每段歸給最右邊的最小值。右掃只乘終點選法數，完整乘積用 `long long`。
