@@ -146,3 +146,9 @@ for (int i = 0; i <= n; i++) {
 - **Trigger:** 要加總所有子陣列的最小值，可以按元素計算貢獻。
 - **Insight:** 左右各掃一趟，先 pop 再讀 `top()`，找出左側最近的 `< arr[i]` 和右側最近的 `<= arr[i]`。貢獻是 `arr[i] * (i - L) * (R - i)`。
 - **Pitfall:** 僅左側跨過等值，讓每段歸給最右邊的最小值。右掃只乘終點選法數，完整乘積用 `long long`。
+
+### [[1856] Maximum Subarray Min-Product](../problems/monotonic-stack/maximum_subarray_min_product.md)
+**Complexity:** Time O(N), Space O(N)
+- **Trigger:** 要最大化子陣列的「最小值 × 區間和」，許多區間能共用同一個最小值。
+- **Insight:** 固定最小值，正整數讓最寬合法區間的和最大。單調棧找邊界，prefix sum 算該區間的和。
+- **Pitfall:** 用 `[L, R)` 存區間時，右界直接存阻擋位置，棧空時存 `n`。區間和是 `prefix[R] - prefix[L]`。
