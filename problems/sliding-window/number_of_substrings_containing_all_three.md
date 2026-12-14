@@ -100,4 +100,4 @@ public:
 - [[76] Minimum Window Substring](minimum_window_substring.md) — 同樣「裝齊一組目標字元」，但求最短而非計數；`formed` 計數器可直接套用。
 - [3] Longest Substring Without Repeating Characters — variable window 計數入門，合法性反向（每字元至多 1 次）。
 - [340] Longest Substring with At Most K Distinct — `atMost(K)` 視窗本體。
-- [992] Subarrays with K Different Integers — `exactly(K) = atMost(K) − atMost(K-1)` 的代表題。
+- [[992] Subarrays with K Different Integers](subarrays_with_k_different_integers.md) — `exactly(K) = atMost(K) − atMost(K-1)` 的代表題。

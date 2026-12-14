@@ -140,3 +140,9 @@ LC 862 轉而維護 Prefix Sum：`prefix_sum[r]-prefix_sum[l] >= k`。Deque 保�
 - **Trigger:** 二元陣列中恰好刪除一格，求最長連續 1。
 - **Insight:** 視窗最多含一個 0，縮窗後以閉區間長度減一（`r - l`）更新答案。
 - **Pitfall:** 全 1 時仍須刪一格，答案為 `n - 1`。
+
+### [[992] Subarrays with K Different Integers](../problems/sliding-window/subarrays_with_k_different_integers.md)
+**Complexity:** Time O(N) expected, Space O(K)
+- **Trigger:** 數恰好含 `K` 種不同元素的連續區間。
+- **Insight:** 固定 `r` 後，至多 `K` 種的左端點形成一段連續後綴，每輪加 `r - l + 1`。恰好 `K` 等於 `atMost(K) - atMost(K - 1)`。
+- **Pitfall:** 頻率歸零時刪除 key，讓 `mp.size()` 等於不同元素數。兩趟漏加 `1` 雖會互相抵消，單獨的 `atMost` 仍會算錯。
