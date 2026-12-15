@@ -108,6 +108,9 @@
 ### [Topological Sort](patterns/topological-sort.md)
 依 directed dependencies 輸出合法順序；使用 indegree + Queue 或 DFS Postorder，並偵測 cycle。
 
+### [Tree](patterns/tree.md)
+依層或路徑走訪樹，按題意追蹤節點的深度、位置或子樹資訊。
+
 ### [Two Pointers](patterns/two-pointers.md)
 從兩端往內掃，用極值判斷哪些配對能一次計入或排除，再移動已處理完的端點。
 
