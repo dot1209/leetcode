@@ -9,7 +9,7 @@
 | Graph BFS / DFS | 133、1293、743、934 等已有練習 | 有覆蓋，獨立性待驗證 | Complete Transition：Discover → Mark/Create → Enqueue/Push → Process；陌生 Graph 變形。 |
 | Union-Find | 827 使用者提供 AC Code | Independent AC 證據（單題） | 在不同型態的連通性問題重新驗證 Root／Size Invariant。 |
 | Binary Search | 410 有完整筆記 | 變形不足 | 標準邊界、Answer Space 可行性證明與新題獨立實作。 |
-| Trees / BST / Tree DP | 124 已練；310 提過 Brute Force | 證據不足 | LCA、BST、Tree DP／Rerooting 類陌生題。 |
+| Trees / BST / Tree DP | 124 已練，310 經提示完成 Leaf Trimming 並回報 AC | Guided AC（310），獨立性待驗證 | 用陌生樹題驗證能否自行證明分層移除的正確性、區分本輪大小與剩餘點數。另測 LCA、BST、Tree DP／Rerooting。 |
 | Dynamic Programming | 1235、115、416、2328 型的筆記／練習 | 有覆蓋，進階 State Modeling 待驗證 | 新 DP 問題的 State、Transition、初始化、最終讀取。 |
 | Trie | 無獨立題目筆記 | Unverified | Trie 建構、查詢及延伸變形。 |
 | Two Pointers / Sorting | 部分 Array 題有關聯 | Unverified（作為獨立 Pattern） | 陌生雙指針與排序後決策問題。 |

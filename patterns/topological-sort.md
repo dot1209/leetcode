@@ -64,3 +64,9 @@ return order;
 - **Trigger:** 依 prerequisites 輸出合法修課順序，若有 directed cycle 則回傳空陣列。
 - **Insight:** 建立 `b -> a`，由 indegree = 0 的節點開始逐步解除 dependency。
 - **Pitfall:** 不可用 adjacency list 長度當 indegree；最後要確認輸出數量等於 numCourses。
+
+### [[310] Minimum Height Trees](../problems/topological-sort/minimum_height_trees.md)
+**Complexity:** Time O(V), Space O(V)
+- **Trigger:** 無向樹要找所有讓樹高最小的根，可以從 degree 為 1 的葉節點往內縮。
+- **Insight:** 借用 Kahn 的 degree 更新方式。整輪移除葉節點後，每個剩餘候選根的高度都恰好減 1，最佳根不變。
+- **Pitfall:** 用剩餘節點數決定何時停。Queue 大小只代表這一輪有幾個葉節點，長鏈一開始也只有兩個。
