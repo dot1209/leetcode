@@ -12,7 +12,7 @@
 | Trees / BST / Tree DP | 124 已練，310 經提示完成 Leaf Trimming 並回報 AC | Guided AC（310），獨立性待驗證 | 用陌生樹題驗證能否自行證明分層移除的正確性、區分本輪大小與剩餘點數。另測 LCA、BST、Tree DP／Rerooting。 |
 | Dynamic Programming | 1235、115、416、2328 型的筆記／練習 | 有覆蓋，進階 State Modeling 待驗證 | 新 DP 問題的 State、Transition、初始化、最終讀取。 |
 | Trie | 無獨立題目筆記 | Unverified | Trie 建構、查詢及延伸變形。 |
-| Two Pointers / Sorting | 部分 Array 題有關聯 | Unverified（作為獨立 Pattern） | 陌生雙指針與排序後決策問題。 |
+| Two Pointers / Sorting | [2563](../problems/two-pointers/count_the_number_of_fair_pairs.md) 自行提出排序與雙指標，完成 C++ 並通過本地測試 | Guided（2563） | 用新題驗證能否自行放寬條件、列出合法索引範圍，並證明每次移動端點都不重不漏。 |
 | Divide & Conquer | 無獨立題目筆記 | Unverified | 需要明確分治思路的題目。 |
 | Greedy / Heap / Intervals | 1353、743、57、1899 等筆記 | 有覆蓋，證明需抽驗 | 交換論證、最小／最大候選更新、排序依據。 |
 | Backtracking | 39、46、78、79 等筆記 | 有覆蓋，進階剪枝未驗證 | 陌生約束與剪枝方案。 |
@@ -23,6 +23,7 @@
 
 ## 優先追蹤的弱點
 
+- **2563 與 992 的計數邊界。** 先說出固定哪個端點，再列出所有能配對的索引。2563 是 `[l+1, r]`，992 是 `[l, r]`。下次追問先讓候選人用一輪短 dry run 自行檢查，再用實際 code 單測 helper。
 - **907：** Contribution Counting、Left Previous ≤／Right Next < 的相異比較規則、Stack 計算時機、Duplicate Tie-breaking。之後用不同題先測，再按 7 天規則考慮重訪 907。
 - **992：** 概念缺口是從固定右端點的單調性推到合法起點後綴，以及用兩次 `atMost` 求恰好值。實作上曾漏掉 `r - l + 1` 的 `+1`，外層相減剛好抵消。用陌生變形回訪，分別驗證推導與 helper 回傳值。
 - **1856：** 提示固定最小值後，自行推出只需檢查最寬合法區間，並自行修正 prefix sum 的右端點。用 `[1, 3, 3]` 複習兩趟掃描的比較條件，以及等值的最右代表。

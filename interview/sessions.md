@@ -11,6 +11,7 @@
 | 2026-12-14 | [[992] Subarrays with K Different Integers](../problems/sliding-window/subarrays_with_k_different_integers.md) | Major Hint（自行提出固定右端點計數與頻率表，`atMost` 的單調性和恰好 `K` 的拆法經引導） | 使用者回報 AC | Not Assessed（完整流程由助理示範） | 初版漏算多個合法起點。最終版本補回閉區間計數的 `+1`。以陌生的計數變形驗證能否自行從單調性推導計數方式，並單獨驗證 helper。 |
 | 2026-12-15 | [[1856] Maximum Subarray Min-Product](../problems/monotonic-stack/maximum_subarray_min_product.md) | Major Hint（提示固定最小值與單調棧邊界，使用者自行推出正整數只需最寬區間） | 使用者回報 AC | Not Assessed（未完成完整 Mock） | 自行實作並修正右端點混用閉區間與半開區間的問題。複習兩趟都替每個索引找邊界，以及等值由最右邊的最小值代表。 |
 | 2026-12-16 | [[310] Minimum Height Trees](../problems/topological-sort/minimum_height_trees.md) | Major Hint（從逐點 DFS 出發，經提示改為整輪移除葉節點並追蹤剩餘點數） | 使用者回報 AC | Not Assessed（未完成完整 Mock） | 自行指出 degree 為 1 的判定，並說明整輪移除讓所有候選根的高度同減 1。初版以 Queue 大小決定停止，經長鏈反例修正。下次用陌生變形驗證分層不變量與停止條件。 |
+| 2026-12-16 | [[2563] Count the Number of Fair Pairs](../problems/two-pointers/count_the_number_of_fair_pairs.md) | Major Hint（自行想到排序與雙指標，經提示先移除下界，再自行給出 `lower-1`） | 自行完成 C++17，本地比對暴力解與大輸入通過，未確認平台 AC | Not Assessed（未完整進行兩次手跑） | 口述時把自己也算入，實作已正確使用 `r-l`。能解釋交換順序不影響和，仍需獨立證明每次移動都結算一整批。追問停在第 k 小的判斷條件，尚未寫二分搜尋。 |
 
 ## 後續新增格式
 
