@@ -23,7 +23,7 @@
 - **寫之前驗證想法。** 對 `[1, 2, 1, 3, 4]` 和 `k = 3`，只看 `r = 3`。至多三種有 4 個合法起點，至多兩種有 2 個，這一輪貢獻 `4 - 2 = 2`。
 - **寫之後驗證程式。** 完整輸入應回傳 `3`。再單測 `atmost([1], 0)`，縮完後 `l = 1`、`r = 0`，應加 `0`。若漏寫 `+1`，兩趟相減時錯誤可能互相抵消。
 
-[面試互動與評估方式](interview/README.md) · [練習紀錄](interview/sessions.md) · [題型覆蓋](interview/coverage.md)
+[面試互動與評估方式](interview/README.md) · [待回訪清單](interview/sessions.md) · [題型覆蓋](interview/coverage.md)
 
 ## 結構
 
