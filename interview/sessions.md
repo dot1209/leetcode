@@ -16,6 +16,11 @@
 - **上次**　二元版已 AC。換成任意整數後，目標是刪掉一個元素，讓剩下的連續區段全部相同。已討論合法條件，還沒實作。
 - **下次**　試著讓同一套程式處理 `[2, 2, 7, 2]` 和 `[2, 2, 2]`。說明怎麼判斷何時縮窗，以及全相同時為何仍要少算一個。
 
+### [315｜Count of Smaller Numbers After Self](../problems/merge-sort/count_of_smaller_numbers_after_self.md) · In Progress
+
+- **上次**　先排除普通 Monotonic Stack，接著自行設計由右往左插入的 BST + 左子樹大小 `less`，處理相等值、累積路徑計數與 C++ 物件生命週期；實作在遞增且大量重複值的測資 TLE，原因是 BST 退化成 O(n²)。我自行想到 Merge Sort 跨左右區間計數，但累積 `rightCount` 的細節經提示補足；最終 Code 由面試官提供，**未獨立 AC**。
+- **下次**　不看範例，先用 `[5,2,6,1]`、`[2,2,1]` 解釋 `rightCount`、Tie-breaking 與 Original Index，再獨立寫完整 C++17 Merge Sort + Counting；測試重複值、排序／逆排序、單元素與剩餘區間回寫，說明 O(n log n) 保證。
+
 ## 換題驗證
 
 ### [2563｜Count the Number of Fair Pairs](../problems/two-pointers/count_the_number_of_fair_pairs.md) · Major Hint
@@ -64,10 +69,8 @@
 
 | 日期 | 題號 |
 |---|---|
+| 2026-12-19 | 315 |
 | 2026-12-16 | 310、2563 |
 | 2026-12-15 | 1856 |
 | 2026-12-14 | 992 |
 | 2026-12-13 | 1760、2444 |
-| 2026-12-12 | 662、907 |
-| 2026-12-10 | 1031 |
-| 2026-12-09 | 421 |

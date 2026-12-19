@@ -92,6 +92,9 @@
 - [Deep Copy](patterns/linked-list/deep-copy.md)
 - [In-place Rewiring](patterns/linked-list/in-place-rewiring.md)
 
+### [Merge Sort](patterns/merge-sort.md)
+分治後合併已排序的子區間，在 Merge 時同步統計原始索引對應的跨區間大小關係。
+
 ### [Monotonic Stack](patterns/monotonic-stack.md)
 用單調的 stack 存住「還在等答案的元素」，pop 的那一刻就是答案定案的那一刻；用於 next greater / smaller 與「以某元素為極值能延伸多遠」類問題。
 

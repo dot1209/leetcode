@@ -14,7 +14,7 @@
 | Dynamic Programming | 1235、115、416、2328 型的筆記／練習 | 有覆蓋，進階 State Modeling 待驗證 | 新 DP 問題的 State、Transition、初始化、最終讀取。 |
 | Trie | 無獨立題目筆記 | Unverified | Trie 建構、查詢及延伸變形。 |
 | Two Pointers / Sorting | [2563](../problems/two-pointers/count_the_number_of_fair_pairs.md) 自行提出排序與雙指標，C++ 通過本地測試，平台 AC 未確認 | Guided（2563） | 用新題驗證能否自行放寬條件、列出合法索引範圍，並證明每次移動端點都不重不漏。 |
-| Divide & Conquer | 無獨立題目筆記 | Unverified | 需要明確分治思路的題目。 |
+| Divide & Conquer | 315 已自行想到 Merge Sort 跨區間計數；完整 Code 由面試官提供 | In Progress（315 尚未獨立 AC） | 不看提示寫完 Merge Sort + Counting；證明右側計數不重複，驗證相等值及回寫。 |
 | Greedy / Heap / Intervals | 1353、743、57、1899 等筆記 | 有覆蓋，證明需抽驗 | 交換論證、最小／最大候選更新、排序依據。 |
 | Backtracking | 39、46、78、79 等筆記 | 有覆蓋，進階剪枝未驗證 | 陌生約束與剪枝方案。 |
 | Graph MST / Advanced Shortest Path | Dijkstra 有筆記；MST 缺獨立題 | MST Unverified | MST、含限制條件的最短路。 |
