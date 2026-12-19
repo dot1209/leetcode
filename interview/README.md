@@ -4,6 +4,7 @@
 
 - [sessions.md](sessions.md) — 待續追問、需要換題驗證的弱點，以及最近七天的出題去重紀錄。
 - [coverage.md](coverage.md) — 依領域彙總證據與待驗證的變形。
+- [neetcode150.md](neetcode150.md) — NeetCode 150 題單、分題型進度、既有筆記與獨立驗證狀態。
 
 ## 系統化選題路線（2026-12-20 起）
 
