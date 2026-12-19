@@ -4,7 +4,7 @@
 
 - [sessions.md](sessions.md) — 待續追問、需要換題驗證的弱點，以及最近七天的出題去重紀錄。
 - [coverage.md](coverage.md) — 依領域彙總證據與待驗證的變形。
-- [neetcode150.md](neetcode150.md) — NeetCode 150 題單、分題型進度、既有筆記與獨立驗證狀態。
+- [neetcode150.md](neetcode150.md) — **每日選題唯一題單與進度 Gate**；記錄當前學習位置、150 題狀態與下一步方向。
 
 ## 系統化選題路線（2026-12-20 起）
 
@@ -13,6 +13,14 @@
 1. **Phase 1：NeetCode 150**（https://neetcode.io/practice）。先建立各主要 Pattern 的獨立掌握證據，按 roadmap 的前置關係逐步練習。
 2. **Phase 2：NeetCode 250 額外 100 題**。在 NeetCode 150 的重要題型都有充分掌握證據後，擴充變形與練習深度。
 3. **Phase 3：題單外 Google L4 變形**。前兩階段穩定後再擴展。不混淆 NeetCode 150 與 LeetCode 官方 Top Interview 150。
+
+### 三份檔案的責任與同步政策
+
+- **[neetcode150.md](neetcode150.md)：選題的 Source of Truth。** 開題前必讀，定位當前 roadmap 題型、候選題與進度；只有此檔的題目才可以作為 Phase 1 的每日新題。
+- **[coverage.md](coverage.md)：題型能力與證據。** 用來決定該練基礎還是弱點變形，但不能越過 neetcode150.md 自行另選題。
+- **[sessions.md](sessions.md)：待續回訪與七天去重。** 防止重複選題，保留上次／下次的卡點；不能用它代替完整題單。
+- **每天開始：** 依序讀 neetcode150.md → coverage.md → sessions.md → 相關程式筆記。若題目不在 NeetCode 150，必須換題而不是繼續。
+- **每題結束：** 更新 neetcode150.md 的該題狀態、分類進度與必要的目前位置；新證據才更新 coverage.md，有需要回訪才更新 sessions.md。若同步有任一失敗，需告知使用者；不能假裝全數完成。
 
 ### 每日選題原則
 

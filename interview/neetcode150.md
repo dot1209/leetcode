@@ -1,10 +1,14 @@
 # NeetCode 150｜Google L4 練習進度
 
-> 階段：**Phase 1 — NeetCode 150**。此檔只追蹤固定題單的完成狀態；詳細解題筆記在 `problems/`，面試回訪與弱點在 [sessions.md](sessions.md)，題型掌握證據在 [coverage.md](coverage.md)。
+> 階段：**Phase 1 — NeetCode 150**。**此檔是每日出題的唯一題單與進度依據（選題 Gate），不只是統計表。**詳細解題筆記在 `problems/`，面試回訪與弱點在 [sessions.md](sessions.md)，題型掌握證據在 [coverage.md](coverage.md)。
 
 - 題單：[NeetCode 150](https://neetcode.io/practice/practice/neetcode150)（18 個類別，150 題）。
 - 建立日期：2026-12-20（Asia/Taipei）。
 - 題目清單依 NeetCode 分類整理；來源為 [NeetCode 網站](https://neetcode.io/practice/practice/neetcode150)，並以 [公開題單資料](https://github.com/krmanik/Anki-NeetCode/blob/main/neetcode-150-list.json) 核對。
+- **當前學習位置：Arrays & Hashing**（依 NeetCode roadmap 順序推進，必要時用已知弱點的題單內變形交錯複習）。
+- **下一次選題：** 先從 Arrays & Hashing 的未驗證題中，依前置概念與近期曝光確認題目；不預先固定當天題號，以免無法處理七天去重與臨時加練。
+- **每次出題前：** 讀本檔「當前學習位置 → 各題狀態」，再對照 [coverage.md](coverage.md) 的題型證據和 [sessions.md](sessions.md) 的最近七天／回訪缺口。**不得只憑 coverage 任意從題單外出題。**
+- **每次結束後：** 先更新本檔當題狀態與 Verified 數，根據真實進展決定是否調整「當前學習位置」；有新增題型證據才同步 coverage；有未完成追問／弱點才同步 sessions。三份紀錄應一致。
 - **目前已獨立驗證：0/150**。這是保守的證據基準，**不表示以前沒做過**；下方有標註 `已有筆記` 的題目即代表曾留下資料，但不直接等同 Independent。
 - 請勿僅因「看過解法／使用提示後 AC／有 GitHub 筆記」就勾選完成。
 
@@ -32,7 +36,7 @@
 | Heap / Priority Queue | 0 | 1 | 7 |
 | Backtracking | 0 | 4 | 10 |
 | Tries | 0 | 0 | 3 |
-| Graphs | 0 | 3 | 13 |
+| Graphs | 0 | 2 | 13 |
 | Advanced Graphs | 0 | 1 | 6 |
 | 1-D Dynamic Programming | 0 | 3 | 12 |
 | 2-D Dynamic Programming | 0 | 1 | 11 |
@@ -40,7 +44,7 @@
 | Intervals | 0 | 1 | 6 |
 | Math & Geometry | 0 | 3 | 8 |
 | Bit Manipulation | 0 | 0 | 7 |
-| **Total** | **0** | **22** | **150** |
+| **Total** | **0** | **21** | **150** |
 
 ---
 
@@ -155,7 +159,7 @@
 
 ## Graphs（0/13 Verified）
 
-- [ ] [Number of Islands](https://neetcode.io/problems/count-number-of-islands?list=neetcode150) · Medium · 已有筆記（[查看](../problems/bfs/islands_and_treasure.md)），待獨立驗證
+- [ ] [Number of Islands](https://neetcode.io/problems/count-number-of-islands?list=neetcode150) · Medium · 未驗證
 - [ ] [Max Area of Island](https://neetcode.io/problems/max-area-of-island?list=neetcode150) · Medium · 未驗證
 - [ ] [Clone Graph](https://neetcode.io/problems/clone-graph?list=neetcode150) · Medium · 已有筆記（[查看](../problems/bfs/clone_graph.md)），待獨立驗證
 - [ ] [Walls And Gates](https://neetcode.io/problems/islands-and-treasure?list=neetcode150) · Medium · 未驗證

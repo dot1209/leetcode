@@ -1,6 +1,6 @@
 # Google L4 — Coverage & Mastery
 
-此表追蹤題型掌握度。只有在陌生變形上獨立完成推導、正確程式、複雜度分析與正確性說明，才標記為 Verified。個別題目的卡點與練習方式見[待回訪清單](sessions.md)。
+此表追蹤題型掌握度，**不單獨決定每日出題範圍**。Phase 1 的實際候選題、各題進度、目前學習位置以 [NeetCode 150 進度表](neetcode150.md) 為準；每日選題必須先讀該表，再以本表評估弱點與前置技能。只有在陌生變形上獨立完成推導、正確程式、複雜度分析與正確性說明，才標記為 Verified。個別題目的卡點與練習方式見[待回訪清單](sessions.md)。
 
 | 領域 | 已有練習證據 | 目前判定 | 下一個驗證方向 |
 |---|---|---|---|
@@ -21,3 +21,9 @@
 | Bit Manipulation / Bitmask | XOR State DP 有紀錄 | 獨立 Bitmask 題型 Unverified | 基本 Bitmask 狀態與合法性驗證。 |
 | Segment Tree / Fenwick Tree | 無獨立題目筆記 | Unverified（次優先） | Range Query／Update 動態問題。 |
 | Math / Counting / Combinatorics | 部分題使用計數技巧 | 未系統驗證 | Count-by-Contribution、組合計數及模運算。 |
+
+## Phase 1 進度同步規則
+
+- **唯一題單／當前位置：** [neetcode150.md](neetcode150.md)。目前在 **Arrays & Hashing**，保守基準 **0/150 Verified**；已有筆記不代表已掌握。
+- **每日出題順序：** 先查進度表定位題型及未驗證候選題 → 對照本檔弱點和 [sessions.md](sessions.md) 的七天去重 → 確認題目屬於 NeetCode 150 → 才出題。
+- **結束時同步：** 題目狀態與進度數先更新 neetcode150.md；只有形成新的題型掌握／缺口證據才改 coverage.md；待回訪細節只寫 sessions.md，三檔不可矛盾。
