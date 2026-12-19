@@ -43,6 +43,12 @@ for (char c : s) freq[c - 'a']++;
 
 ## Problems
 
+### [[49] Group Anagrams](../problems/frequency-counting/group_anagrams.md)
+**Complexity:** Average Time O(nL), Space O(nL)（原始字串最長長度為 L）
+- **Trigger:** 將內容字母及次數相同、順序不同的原始字串分組。
+- **Insight:** 固定 `a-z` 順序，把每個非零字母與 Count 編成無歧義的 Key，使用 Hash Map 聚合原始字串。
+- **Pitfall:** Encoding 不可直接拼接裸數字；`unordered_map` 的 String Key Hashing 與儲存副本都要算入分析；單題 AC 尚不代表 Pattern Verified。
+
 ### [[1189] Maximum Number of Balloons](../problems/frequency-counting/max_number_of_balloons.md)
 **Complexity:** Time O(n), Space O(1)
 - **Trigger:** 用 `text` 裡的字元重複拼 `balloon`，問最多拼幾個 → 經典 bottleneck min

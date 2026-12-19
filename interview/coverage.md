@@ -4,7 +4,7 @@
 
 | 領域 | 已有練習證據 | 目前判定 | 下一個驗證方向 |
 |---|---|---|---|
-| Array / Hash / Prefix Sum | 525、437 有筆記；1590 回報 AC | Guided AC（1590），獨立性待驗證 | 相同 Prefix 狀態在最短、最長、計數的不同題上決定 Map 的保存策略。 |
+| Array / Hash / Prefix Sum | [49](../problems/frequency-counting/group_anagrams.md) 回報 AC（Frequency Encoding + Hash），有語法協助；525、437 有筆記，1590 回報 AC | Minor Hint / AC（49），本領域獨立性仍待驗證 | 在 NeetCode 150 的另一個陌生 Arrays & Hashing 題目，獨立完成 Key/State 設計、完整 C++17 與邊界測試。 |
 | Sliding Window | 1493 二元版與 992 回報 AC，2444 曾需引導 | Guided（992、2444） | 驗證能否從單調性推導合法起點範圍與批次計數。 |
 | Monotonic Stack / Deque | 239、862 有筆記，907 回報完成，1856 回報 AC | Guided（907、1856） | 驗證相同值歸屬、邊界定義與更新順序。 |
 | Graph BFS / DFS | 133、1293、743、934 等已有練習 | 有覆蓋，獨立性待驗證 | Complete Transition：Discover → Mark/Create → Enqueue/Push → Process；陌生 Graph 變形。 |
