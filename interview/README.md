@@ -5,6 +5,23 @@
 - [sessions.md](sessions.md) — 待續追問、需要換題驗證的弱點，以及最近七天的出題去重紀錄。
 - [coverage.md](coverage.md) — 依領域彙總證據與待驗證的變形。
 
+## 系統化選題路線（2026-12-20 起）
+
+每日 Google L4 Coding/DSA Practice 改用固定題單優先，不再從整個 LeetCode 題庫自由抽題：
+
+1. **Phase 1：NeetCode 150**（https://neetcode.io/practice）。先建立各主要 Pattern 的獨立掌握證據，按 roadmap 的前置關係逐步練習。
+2. **Phase 2：NeetCode 250 額外 100 題**。在 NeetCode 150 的重要題型都有充分掌握證據後，擴充變形與練習深度。
+3. **Phase 3：題單外 Google L4 變形**。前兩階段穩定後再擴展。不混淆 NeetCode 150 與 LeetCode 官方 Top Interview 150。
+
+### 每日選題原則
+
+- 以 NeetCode roadmap 分類為學習地圖，**按題型成組練習**；優先補未覆蓋／未驗證的基礎，不無目的每天跳換 Pattern。
+- 依現有 `coverage.md`、`sessions.md`、既有筆記與最近七天練習記錄選題；約 70% 補題型缺口、30% 以**題單內不同題**驗證曾經的弱點。不是每七天小樣本必須精準達成比例。
+- 主要用 Medium 驗證；必要時安排 Easy 建立前置技能，Hard 留到具備必要能力時。近期完整 7 天內不得重出同一題；已獨立掌握的題目不要機械重刷。
+- **掌握不等於看過或被引導寫出答案。** 需要在陌生題／變形上自行推導演算法、不變量、Worst-Case Complexity、正確 C++17 實作與正常／邊界測試，才標記 Verified。教師提供的完整 Code 不算獨立 AC。
+- 不因題單政策而刪除既有題外筆記或回訪事項（例如 LC 315）；但題外待回訪不自動優先於第一階段的核心題單。
+- 選題前確認該題確實屬於當前階段題單，並持續沿用下方的五步白板流程、提示分級、正式 Session Outcome 與 GitHub Commit 驗證規則。
+
 ## 白板題面試流程
 
 每日練習依照[白板題面試流程](../README.md#白板題面試流程)進行。每輪只問一個問題，等回答後再往下。已經講清楚的步驟直接採認，跳步時先補問缺口。
