@@ -25,6 +25,11 @@
 
 ## 換題驗證
 
+### [49｜Group Anagrams](../problems/frequency-counting/group_anagrams.md) · C++ Move Semantics 待回訪
+
+- **上次**　能自行將 `const auto& [k, v]` 改成 `auto& [k, v]`，讓 `std::move(v)` 可觸發 Move Construction；但需要提示才能區分 `const T&&` 與 `T&&`，也曾誤認被 Move 後必為空。
+- **下次**　不看提示，解釋 `std::move(const T&)` 的型別、Copy/Move Constructor 的選擇，以及 moved-from state 的保證。主題維持 Minor Hint / AC，不算 Verified。
+
 ### [2563｜Count the Number of Fair Pairs](../problems/two-pointers/count_the_number_of_fair_pairs.md) · Major Hint
 
 - **上次**　我想到排序和雙指標，但兩端相加合法時，移哪邊都像會漏算。提示先拿掉下界後才接上批次計數，口述時還把自己算成一對。
