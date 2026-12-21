@@ -98,4 +98,4 @@ ans = max(tasks.size(), (maxFreq - 1) * (n + 1) + maxCount)
 - [253] Meeting Rooms II — min-heap 維護當前進行中會議的結束時間
 - [1834] Single-Threaded CPU — heap 模擬 CPU 排程，類似「動態取下一個該處理的任務」
 - [358] Rearrange String k Distance Apart — 結構幾乎一樣，把字母當任務、`k-1` 當冷卻時間
-- [347] Top K Frequent Elements — 用 heap 維護 top-k，限制 heap 大小到 k 把 time 壓到 O(n log k)
+- [[347] Top K Frequent Elements](../frequency-counting/top_k_frequent_elements.md) — 用 heap 維護 top-k，限制 heap 大小到 k 把 time 壓到 O(n log k)

@@ -89,4 +89,4 @@ public:
 ## Related Problems
 
 - [242] Valid Anagram — 用相同的字母頻率模型判斷兩字串是否為 Anagram。
-- [347] Top K Frequent Elements — 同樣需要先 Count，再決定後續資料組織方式。
+- [[347] Top K Frequent Elements](top_k_frequent_elements.md) — 同樣需要先 Count，再決定後續資料組織方式。

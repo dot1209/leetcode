@@ -49,6 +49,12 @@ for (char c : s) freq[c - 'a']++;
 - **Insight:** 固定 `a-z` 順序，把每個非零字母與 Count 編成無歧義的 Key，使用 Hash Map 聚合原始字串。
 - **Pitfall:** Encoding 不可直接拼接裸數字；`unordered_map` 的 String Key Hashing 與儲存副本都要算入分析；單題 AC 尚不代表 Pattern Verified。
 
+### [[347] Top K Frequent Elements](../problems/frequency-counting/top_k_frequent_elements.md)
+**Complexity:** Average Time O(n), Worst-case Time O(nm), Space O(n)（m 為不同元素數）
+- **Trigger:** 找出最高頻率的 K 個元素；頻率為有界整數。
+- **Insight:** 利用 Array Index 隱含排序，將元素放入對應頻率的 Bucket，倒序掃描直到收集滿 K 個。
+- **Pitfall:** Bucket 大小由最大頻率決定而非 K；相同頻率可有多個元素，並需考量 Hash Collision 的最壞成本。
+
 ### [[1189] Maximum Number of Balloons](../problems/frequency-counting/max_number_of_balloons.md)
 **Complexity:** Time O(n), Space O(1)
 - **Trigger:** 用 `text` 裡的字元重複拼 `balloon`，問最多拼幾個 → 經典 bottleneck min

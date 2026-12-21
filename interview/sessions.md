@@ -25,6 +25,11 @@
 
 ## 換題驗證
 
+### [347｜Top K Frequent Elements](../problems/frequency-counting/top_k_frequent_elements.md) · Major Hint
+
+- **上次**　先想到頻率排序與 Heap，但大小為 K 的 Max-Heap 無法直接淘汰最低頻者，且漏算掃描全部不同元素的成本。經提示才從頻率範圍推導 Array Index 隱含排序；最終獨立實作、回報 AC，手跑時曾把元素值誤當頻率。
+- **下次**　換題獨立辨認有界整數鍵能否直接作 Index（Counting／Bucket Sort），說明值域而非 K 決定容量；分析建立 Bucket、倒序掃描與 Hash Collision 的完整成本。
+
 ### [49｜Group Anagrams](../problems/frequency-counting/group_anagrams.md) · C++ Move Semantics 待回訪
 
 - **上次**　能自行將 `const auto& [k, v]` 改成 `auto& [k, v]`，讓 `std::move(v)` 可觸發 Move Construction；但需要提示才能區分 `const T&&` 與 `T&&`，也曾誤認被 Move 後必為空。
@@ -76,9 +81,8 @@
 
 | 日期 | 題號 |
 |---|---|
+| 2026-12-22 | 347 |
 | 2026-12-20 | 49 |
 | 2026-12-19 | 315 |
 | 2026-12-16 | 310、2563 |
 | 2026-12-15 | 1856 |
-| 2026-12-14 | 992 |
-| 2026-12-13 | 1760、2444 |
