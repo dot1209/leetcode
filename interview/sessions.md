@@ -27,8 +27,8 @@
 
 ### [36｜Valid Sudoku](../problems/frequency-counting/valid_sudoku.md) · Minor Hint
 
-- **上次**　自行將三次檢查合為每格一次，算出 Block ID，使用固定值域的三張出現表。復盤時發現不必依 Block 順序遍歷，只要由座標算出 ID。原始 Code 回報 AC，但手跑曾反覆把數字值當零基 Index。
-- **下次**　換陌生題驗證固定值域的映射；用最小值與最大值逐一確認陣列 Index，確保手跑與實際 Code 一致。若回訪本題，討論三次掃描與空間的取捨。
+- **上次**　自行將三次檢查合為每格一次，算出 Block ID，使用固定值域的三張出現表。復盤時發現不必依 Block 順序遍歷，只要由座標算出 ID。原始 Code 回報 AC，但手跑曾反覆把數字值當零基 Index。動態更新 Follow-up 先想到 Frequency + Conflict Map，再經提示改用全域衝突計數；曾漏更新 Block、誤判 Threshold Crossing，初版另漏寫回 Board 等狀態維護。修正版通過本地測試。
+- **下次**　不看提示，說明 `invalid_cnt` 對應的 Invariant，手跑頻率 1 → 2 → 3 → 2 → 1；完整處理空格、替換、同值更新，檢查 Row、Column、Block 與 Board 四份狀態同步、零基 Index、回傳條件。再以陌生題驗證增量計數。
 
 ### [347｜Top K Frequent Elements](../problems/frequency-counting/top_k_frequent_elements.md) · Major Hint
 

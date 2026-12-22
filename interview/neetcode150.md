@@ -57,7 +57,7 @@
 - [ ] [Top K Frequent Elements](https://neetcode.io/problems/top-k-elements-in-list?list=neetcode150) · Medium · **Major Hint / AC（2026-12-22）**；[解題筆記](../problems/frequency-counting/top_k_frequent_elements.md)，核心轉換待陌生題獨立驗證
 - [ ] [Encode and Decode Strings](https://neetcode.io/problems/string-encode-and-decode?list=neetcode150) · Medium · 未驗證
 - [ ] [Product of Array Except Self](https://neetcode.io/problems/products-of-array-discluding-self?list=neetcode150) · Medium · 未驗證
-- [ ] [Valid Sudoku](https://neetcode.io/problems/valid-sudoku?list=neetcode150) · Medium · **Minor Hint / AC（2026-12-23）**；[解題筆記](../problems/frequency-counting/valid_sudoku.md)，曾解過，待陌生題獨立驗證
+- [ ] [Valid Sudoku](https://neetcode.io/problems/valid-sudoku?list=neetcode150) · Medium · **Minor Hint / AC（2026-12-23）**；[解題筆記](../problems/frequency-counting/valid_sudoku.md)，曾解過，待陌生題獨立驗證；動態更新 Follow-up 經引導完成，本地測試通過
 - [ ] [Longest Consecutive Sequence](https://neetcode.io/problems/longest-consecutive-sequence?list=neetcode150) · Medium · 未驗證
 
 ## Two Pointers（0/5 Verified）

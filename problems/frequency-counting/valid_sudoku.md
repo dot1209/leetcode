@@ -92,7 +92,81 @@ public:
 
 - 推廣至 N × N 棋盤（N 為完全平方數），如何由座標計算 Block ID？
 - 保持 O(N²) 時間，能否將額外空間從 O(N²) 降為 O(N)？
-- 頻繁更新單個 Cell 時，如何增量維護棋盤合法性，並處理刪除與替換操作？
+### Dynamic Sudoku Editor（增量合法性維護）
+
+需求：初始空棋盤，`update(r,c,val)` 支援新增、替換與刪除；`isValid()` 查詢整個棋盤是否合法。允許暫時存在多筆衝突，兩種操作都要求最壞 O(1)，不重新掃描棋盤。
+
+我先想到將三張 Boolean Array 改成 Frequency Array，保留所有出現次數。即使兩個 7 互相衝突，也不一定是後加入的格子要刪除；只需知道對應分組的次數是否大於 1，不必保存衝突位置。最初提議用三張 Hash Map 記錄所有頻率大於 1 的項目，查詢 Map 是否為空；這能提供平均 O(1) 更新，但無法保證 Hash Collision 下的最壞成本。
+
+經提示改用單一整數 `invalid_cnt` 取代 Hash Map，像維護計數器一樣增量更新。它的 Invariant 是三張 Frequency Array 中，值大於 1 的表格項目數，而非互相衝突的格子對數。
+
+| 頻率變化 | invalid_cnt 的變化 |
+|---|---|
+| 1 → 2 | +1 |
+| 2 → 3 | 不變 |
+| 3 → 2 | 不變 |
+| 2 → 1 | -1 |
+
+**Threshold Crossing：只在合法狀態與不合法狀態之間轉換時更新計數。** 同一對格子可能同時違反 Row 和 Block 規則，因此可貢獻兩個衝突項目；不必去重，因為只關心 `invalid_cnt == 0`。
+
+更新時以兩個獨立的 `if` 統一處理四種轉換（空→數字、數字→空、數字→數字、空→空）：如果舊值不是空，從 Row、Column、Block 各減一次；如果新值不是空，則各加一次。最後將新值寫回 `board[r][c]`，讓下次更新能取得正確的舊狀態。同值替換也會正確地先減再加。
+
+#### 我的 C++17 修正版（原樣保留，非 LeetCode AC）
+
+```cpp
+class Sudoku {
+public:
+    Sudoku(): invalid_cnt(0), row(9, vector<int>(9, 0)), col(9, vector<int>(9, 0)), block(9, vector<int>(9, 0)), board(9, vector<char>(9, '.')) {
+    }
+    void update(int r, int c, char val) {
+        char orig = board[r][c];
+        int block_id = 3 * (r/3) + c/3;
+        if (orig != '.') {
+            int orig_val = orig-'0'-1;
+            if (--row[r][orig_val] == 1) {
+                invalid_cnt--;
+            }
+            if (--col[c][orig_val] == 1) {
+                invalid_cnt--;
+            }
+            if (--block[block_id][orig_val] == 1) {
+                invalid_cnt--;
+            }
+        }
+        if (val != '.') {
+            if (++row[r][val-'0'-1] == 2) {
+                invalid_cnt++;
+            }
+            if (++col[c][val-'0'-1] == 2) {
+                invalid_cnt++;
+            }
+            if (++block[block_id][val-'0'-1] == 2) {
+                invalid_cnt++;
+            }
+        }
+        board[r][c] = val;
+    }
+    bool isValid() {
+        return invalid_cnt == 0;
+    }
+private:
+    int invalid_cnt;
+    vector<vector<int>> row;
+    vector<vector<int>> col;
+    vector<vector<int>> block;
+    vector<vector<char>> board;
+};
+```
+
+**複雜度：** `update()` 最多操作六個 Frequency Counter 與一格 Board；`isValid()` 只讀一個整數，兩者最壞時間 O(1)。推廣至 N × N，儲存棋盤與三張 Frequency Array 需 O(N²) 空間。
+
+#### 驗證與回訪
+
+- 手跑依序插入同一 Row、Block 內的三個 7，再刪掉其中兩個，正確的 `invalid_cnt` 序列為 0、2、2、2、0。起初漏掉 Block，之後又在頻率 3 → 2 時誤減衝突計數，經反例修正。
+- 初版實作另有四個疏漏：刪除舊值兩次（以及區域變數超出作用域）、沒將新值寫回 Board、字元到零基 Index 越界、`isValid()` 判斷反向。經逐項追問後自行貼出完整修正版。
+- 最後獨立手跑 `update(0,0,'9')`、同值更新、`update(0,1,'9')`、`update(0,1,'.')`，正確得到 0、0、2、0。
+- 面試官以 C++17 編譯修正版，指定邊界案例與 50,000 次隨機更新、40,500 次清空更新均通過，逐次比對全棋盤掃描的 Oracle。沒有平台提交，不記為 AC。
+- **Follow-up：Major Hint／本地測試通過。** 能自行提出 Frequency + Conflict Map，最終標量計數、Threshold Crossing、實作缺漏經引導校正。原題狀態維持 Minor Hint / AC，Verified 不變。
 
 ## Related Problems
 
