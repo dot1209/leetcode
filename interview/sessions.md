@@ -25,6 +25,11 @@
 
 ## 換題驗證
 
+### [36｜Valid Sudoku](../problems/frequency-counting/valid_sudoku.md) · Minor Hint
+
+- **上次**　自行將三次檢查合為每格一次，算出 Block ID，使用固定值域的三張出現表。復盤時發現不必依 Block 順序遍歷，只要由座標算出 ID。原始 Code 回報 AC，但手跑曾反覆把數字值當零基 Index。
+- **下次**　換陌生題驗證固定值域的映射；用最小值與最大值逐一確認陣列 Index，確保手跑與實際 Code 一致。若回訪本題，討論三次掃描與空間的取捨。
+
 ### [347｜Top K Frequent Elements](../problems/frequency-counting/top_k_frequent_elements.md) · Major Hint
 
 - **上次**　先想到頻率排序與 Heap，但大小為 K 的 Max-Heap 無法直接淘汰最低頻者，且漏算掃描全部不同元素的成本。經提示才從頻率範圍推導 Array Index 隱含排序；最終獨立實作、回報 AC，手跑時曾把元素值誤當頻率。
@@ -81,8 +86,8 @@
 
 | 日期 | 題號 |
 |---|---|
+| 2026-12-23 | 36 |
 | 2026-12-22 | 347 |
 | 2026-12-20 | 49 |
 | 2026-12-19 | 315 |
 | 2026-12-16 | 310、2563 |
-| 2026-12-15 | 1856 |

@@ -4,7 +4,7 @@
 
 | 領域 | 已有練習證據 | 目前判定 | 下一個驗證方向 |
 |---|---|---|---|
-| Array / Hash / Prefix Sum | [49](../problems/frequency-counting/group_anagrams.md) 回報 AC（Frequency Encoding + Hash），有語法協助；[347](../problems/frequency-counting/top_k_frequent_elements.md) 回報 AC（Bucket Sort），有界整數頻率作 Index 的觀察需引導；525、437 有筆記，1590 回報 AC | Minor Hint / AC（49）、Major Hint / AC（347），本領域獨立性仍待驗證 | 在 NeetCode 150 的另一個陌生 Arrays & Hashing 題目，獨立完成 Key/State 設計、完整 C++17 與邊界測試；另驗證能否自行利用有界整數值域省去比較排序。 |
+| Array / Hash / Prefix Sum | [49](../problems/frequency-counting/group_anagrams.md) 回報 AC（Frequency Encoding + Hash），有語法協助；[347](../problems/frequency-counting/top_k_frequent_elements.md) 回報 AC（Bucket Sort），有界整數頻率作 Index 的觀察需引導；[36](../problems/frequency-counting/valid_sudoku.md) 自行設計固定值域 Row、Column、Block 狀態並回報 AC，口述零基 Index 需提醒；525、437 有筆記，1590 回報 AC | Minor Hint / AC（49）、Major Hint / AC（347）、Minor Hint / AC（36，曾解過），本領域陌生題獨立性仍待驗證 | 在 NeetCode 150 的另一個陌生 Arrays & Hashing 題目，獨立完成 Key/State 設計、完整 C++17 與邊界測試；另驗證能否自行利用有界整數值域省去比較排序。 |
 | Sliding Window | 1493 二元版與 992 回報 AC，2444 曾需引導 | Guided（992、2444） | 驗證能否從單調性推導合法起點範圍與批次計數。 |
 | Monotonic Stack / Deque | 239、862 有筆記，907 回報完成，1856 回報 AC | Guided（907、1856） | 驗證相同值歸屬、邊界定義與更新順序。 |
 | Graph BFS / DFS | 133、1293、743、934 等已有練習 | 有覆蓋，獨立性待驗證 | Complete Transition：Discover → Mark/Create → Enqueue/Push → Process；陌生 Graph 變形。 |

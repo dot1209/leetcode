@@ -43,6 +43,12 @@ for (char c : s) freq[c - 'a']++;
 
 ## Problems
 
+### [[36] Valid Sudoku](../problems/frequency-counting/valid_sudoku.md)
+**Complexity:** Time O(N²), Space O(N²)（推廣至 N × N 棋盤）
+- **Trigger:** 在不同 Row、Column、Block 檢查固定值域內的重複數字。
+- **Insight:** 三張出現表以分組 ID 與數值 Index 查詢；由座標直接算 Block ID，遍歷不受宮格順序限制。
+- **Pitfall:** 跨 Block 的 Row、Column 狀態不可重置；字元值應映射至零基 Index。
+
 ### [[49] Group Anagrams](../problems/frequency-counting/group_anagrams.md)
 **Complexity:** Average Time O(nL), Space O(nL)（原始字串最長長度為 L）
 - **Trigger:** 將內容字母及次數相同、順序不同的原始字串分組。
