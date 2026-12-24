@@ -25,6 +25,11 @@
 
 ## 換題驗證
 
+### [128｜Longest Consecutive Sequence](../problems/frequency-counting/longest_consecutive_sequence.md) · Minor Hint
+
+- **上次**　自己想到由大往小找，`x + 1` 不存在才出發。用重複起點的反例後改掃集合，C++17 自行實作 AC。曾把起點個數當作判斷次數，並把雜湊最壞時間說成 O(n log n)。
+- **下次**　換題時先數外層判斷、內層成功與失敗各幾次，再乘上單次操作的平均與最壞成本。用重複值測試是否會重做同一段工作。
+
 ### [36｜Valid Sudoku](../problems/frequency-counting/valid_sudoku.md) · Minor Hint
 
 - **上次**　自行將三次檢查合為每格一次，算出 Block ID，使用固定值域的三張出現表。復盤時發現不必依 Block 順序遍歷，只要由座標算出 ID。原始 Code 回報 AC，但手跑曾反覆把數字值當零基 Index。動態更新 Follow-up 先想到 Frequency + Conflict Map，再經提示改用全域衝突計數；曾漏更新 Block、誤判 Threshold Crossing，初版另漏寫回 Board 等狀態維護。修正版通過本地測試。
@@ -86,8 +91,8 @@
 
 | 日期 | 題號 |
 |---|---|
+| 2026-12-25 | 128 |
 | 2026-12-23 | 36 |
 | 2026-12-22 | 347 |
 | 2026-12-20 | 49 |
 | 2026-12-19 | 315 |
-| 2026-12-16 | 310、2563 |

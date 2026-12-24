@@ -55,6 +55,12 @@ for (char c : s) freq[c - 'a']++;
 - **Insight:** 固定 `a-z` 順序，把每個非零字母與 Count 編成無歧義的 Key，使用 Hash Map 聚合原始字串。
 - **Pitfall:** Encoding 不可直接拼接裸數字；`unordered_map` 的 String Key Hashing 與儲存副本都要算入分析；單題 AC 尚不代表 Pattern Verified。
 
+### [[128] Longest Consecutive Sequence](../problems/frequency-counting/longest_consecutive_sequence.md)
+**Complexity:** Average Time O(n), Worst-case Time O(n²), Space O(m)（m 為不同元素數）
+- **Trigger:** 數值必須連續，輸入順序與重複次數不影響答案。
+- **Insight:** 用 Hash Set 記錄是否出現。只從缺少 `x + 1` 的值往下找，每段只走一次。
+- **Pitfall:** 第二輪若掃原陣列，重複的起點會讓同一段被多次搜尋。掃集合才能保證恰好 `2m` 次查詢。
+
 ### [[347] Top K Frequent Elements](../problems/frequency-counting/top_k_frequent_elements.md)
 **Complexity:** Average Time O(n), Worst-case Time O(nm), Space O(n)（m 為不同元素數）
 - **Trigger:** 找出最高頻率的 K 個元素；頻率為有界整數。
