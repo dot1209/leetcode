@@ -58,4 +58,4 @@ return ans;
 ## Related Problems
 - [383] Ransom Note — 同樣比對「擁有 vs 需要」的字母數，只是問能否拼出 1 份（每個字母 `have[c] >= need[c]`）。
 - [1160] Find Words That Can Be Formed by Characters — 對每個候選字檢查 `have >= need`，累加能拼出的字長。
-- [242] Valid Anagram — 兩張頻率表是否完全相等。
+- [[242] Valid Anagram](valid_anagram.md) — 兩張頻率表是否完全相等。

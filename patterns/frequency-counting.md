@@ -61,6 +61,12 @@ for (char c : s) freq[c - 'a']++;
 - **Insight:** 用 Hash Set 記錄是否出現。只從缺少 `x + 1` 的值往下找，每段只走一次。
 - **Pitfall:** 第二輪若掃原陣列，重複的起點會讓同一段被多次搜尋。掃集合才能保證恰好 `2m` 次查詢。
 
+### [[242] Valid Anagram](../problems/frequency-counting/valid_anagram.md)
+**Complexity:** Time O(n+m), Space O(1)（固定字母表；不計輸入副本）
+- **Trigger:** 字元可任意重排，判斷兩個字串是否具有相同的字元及出現次數。
+- **Insight:** 用單一 26 格頻率差值表，分別累加與累減，最後確認全部為零。
+- **Pitfall:** 必須比較次數而非僅比較字元是否出現，也不要忽略負的差值。
+
 ### [[347] Top K Frequent Elements](../problems/frequency-counting/top_k_frequent_elements.md)
 **Complexity:** Average Time O(n), Worst-case Time O(nm), Space O(n)（m 為不同元素數）
 - **Trigger:** 找出最高頻率的 K 個元素；頻率為有界整數。
