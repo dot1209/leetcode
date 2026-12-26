@@ -1,10 +1,10 @@
 # Google L4 — Coverage & Mastery
 
-此表追蹤題型掌握度，**不單獨決定每日出題範圍**。Phase 1 的實際候選題、各題進度、目前學習位置以 [NeetCode 150 進度表](neetcode150.md) 為準；每日選題必須先讀該表，再以本表評估弱點與前置技能。只有在陌生變形上獨立完成推導、正確程式、複雜度分析與正確性說明，才標記為 Verified。個別題目的卡點與練習方式見[待回訪清單](sessions.md)。
+此表追蹤題型掌握度，**不單獨決定每日出題範圍**。Phase 1 的實際候選題、各題進度、目前學習位置以 [NeetCode 150 進度表](neetcode150.md) 為準；每日選題必須先讀該表，再以本表評估弱點與前置技能。逐題 Verified 以不看題解、不接受演算法提示的獨立推導、實作及測試為準，曾解過亦可；本表的 Pattern Mastery 另以陌生變形的獨立完成與跨題遷移能力判定。個別題目的卡點與練習方式見[待回訪清單](sessions.md)。
 
 | 領域 | 已有練習證據 | 目前判定 | 下一個驗證方向 |
 |---|---|---|---|
-| Array / Hash / Prefix Sum | [49](../problems/frequency-counting/group_anagrams.md) 回報 AC（Frequency Encoding + Hash），有語法協助；[347](../problems/frequency-counting/top_k_frequent_elements.md) 回報 AC（Bucket Sort），有界整數頻率作 Index 的觀察需引導；[36](../problems/frequency-counting/valid_sudoku.md) 自行設計固定值域 Row、Column、Block 狀態並回報 AC，口述零基 Index 需提醒；36 的動態更新延伸題經引導完成 Threshold Crossing 與全域衝突計數，本地測試通過。[128](../problems/frequency-counting/longest_consecutive_sequence.md) 自行推導由大往小的起點條件並寫出 Hash Set 解法，經反例釐清重複起點，提示後修正查詢次數與碰撞成本。[242](../problems/frequency-counting/valid_anagram.md) 無演算法提示完成固定字元值域的 Frequency Difference Array、最壞複雜度及手跑，本地測試通過（曾解過）。525、437 有筆記，1590 回報 AC | Minor Hint / AC（49）、Major Hint / AC（347）、Minor Hint / AC（36，曾解過）、Minor Hint / AC（128）；242 無演算法提示、本地測試通過（曾解過），本領域陌生題獨立性仍待驗證 | 在 NeetCode 150 的另一個陌生 Arrays & Hashing 題目，獨立設計狀態，說明總操作次數與單次最壞成本，完成 C++17 與邊界測試；另驗證能否自行利用有界整數值域省去比較排序，以及增量統計中每次狀態轉換是否完整。 |
+| Array / Hash / Prefix Sum | [49](../problems/frequency-counting/group_anagrams.md) 回報 AC（Frequency Encoding + Hash），有語法協助；[347](../problems/frequency-counting/top_k_frequent_elements.md) 回報 AC（Bucket Sort），有界整數頻率作 Index 的觀察需引導；[36](../problems/frequency-counting/valid_sudoku.md) 自行設計固定值域 Row、Column、Block 狀態並回報 AC，口述零基 Index 需提醒；36 的動態更新延伸題經引導完成 Threshold Crossing 與全域衝突計數，本地測試通過。[128](../problems/frequency-counting/longest_consecutive_sequence.md) 自行推導由大往小的起點條件並寫出 Hash Set 解法，經反例釐清重複起點，提示後修正查詢次數與碰撞成本。[242](../problems/frequency-counting/valid_anagram.md) 無演算法提示完成固定字元值域的 Frequency Difference Array、最壞複雜度及手跑，本地測試通過（曾解過）。525、437 有筆記，1590 回報 AC | Minor Hint / AC（49）、Major Hint / AC（347）、Minor Hint / AC（36，曾解過）、Minor Hint / AC（128）；242 Independent / Verified（曾解過，本地測試通過，平台 AC 未確認）；本領域仍需陌生題的跨題遷移證據 | 在 NeetCode 150 的另一個陌生 Arrays & Hashing 題目，獨立設計狀態，說明總操作次數與單次最壞成本，完成 C++17 與邊界測試；另驗證能否自行利用有界整數值域省去比較排序，以及增量統計中每次狀態轉換是否完整。 |
 | Sliding Window | 1493 二元版與 992 回報 AC，2444 曾需引導 | Guided（992、2444） | 驗證能否從單調性推導合法起點範圍與批次計數。 |
 | Monotonic Stack / Deque | 239、862 有筆記，907 回報完成，1856 回報 AC | Guided（907、1856） | 驗證相同值歸屬、邊界定義與更新順序。 |
 | Graph BFS / DFS | 133、1293、743、934 等已有練習 | 有覆蓋，獨立性待驗證 | Complete Transition：Discover → Mark/Create → Enqueue/Push → Process；陌生 Graph 變形。 |
@@ -24,6 +24,6 @@
 
 ## Phase 1 進度同步規則
 
-- **唯一題單／當前位置：** [neetcode150.md](neetcode150.md)。目前在 **Arrays & Hashing**，保守基準 **0/150 Verified**；已有筆記不代表已掌握。
+- **唯一題單／當前位置：** [neetcode150.md](neetcode150.md)。目前在 **Arrays & Hashing**，逐題進度 **1/150 Verified**；已有筆記不代表已掌握。
 - **每日出題順序：** 先查進度表定位題型及未驗證候選題 → 對照本檔弱點和 [sessions.md](sessions.md) 的七天去重 → 確認題目屬於 NeetCode 150 → 才出題。
 - **結束時同步：** 題目狀態與進度數先更新 neetcode150.md；只有形成新的題型掌握／缺口證據才改 coverage.md；待回訪細節只寫 sessions.md，三檔不可矛盾。

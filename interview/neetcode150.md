@@ -9,7 +9,7 @@
 - **下一次選題：** 先從 Arrays & Hashing 的未驗證題中，依前置概念與近期曝光確認題目；不預先固定當天題號，以免無法處理七天去重與臨時加練。
 - **每次出題前：** 讀本檔「當前學習位置 → 各題狀態」，再對照 [coverage.md](coverage.md) 的題型證據和 [sessions.md](sessions.md) 的最近七天／回訪缺口。**不得只憑 coverage 任意從題單外出題。**
 - **每次結束後：** 先更新本檔當題狀態與 Verified 數，根據真實進展決定是否調整「當前學習位置」；有新增題型證據才同步 coverage；有未完成追問／弱點才同步 sessions。三份紀錄應一致。
-- **目前已獨立驗證：0/150**，已練習（含提示）至少 5 題：LC 49（Minor Hint / AC）、LC 347（Major Hint / AC）、LC 36（Minor Hint / AC）、LC 128（Minor Hint / AC）、LC 242（無演算法提示／本地測試通過，曾解過），皆待陌生題驗證。這是保守的證據基準，**不表示以前沒做過**；下方有標註 `已有筆記` 的題目即代表曾留下資料，但不直接等同 Independent。
+- **目前已獨立驗證：1/150**，已練習（含提示）至少 5 題：LC 242（Independent / Verified，本地測試通過，曾解過）；LC 49（Minor Hint / AC）、LC 347（Major Hint / AC）、LC 36（Minor Hint / AC）、LC 128（Minor Hint / AC）仍待逐題獨立驗證。這是保守的證據基準，**不表示以前沒做過**；下方有標註 `已有筆記` 的題目即代表曾留下資料，但不直接等同 Independent。
 - 請勿僅因「看過解法／使用提示後 AC／有 GitHub 筆記」就勾選完成。
 
 ## 狀態與更新規則
@@ -18,7 +18,8 @@
 - `[ ] 已有筆記，待獨立驗證`：曾留資料或 AC 紀錄，但還缺完整的獨立實作與驗證證據。
 - `[ ] In Progress`：已開始練習，還沒完成；詳細卡點寫入 `sessions.md`。
 - `[ ] Guided AC`：經提示後完成正確解法，保留回訪；不算 Verified。
-- `[x] Verified`：陌生題／變形，獨立提出演算法與正確性理由、Worst-Case Complexity，完成 C++17、測過正常和邊界並有具體紀錄。需在確認證據後才勾選；更新分類標題和全局計數。
+- `[x] Verified`：不看題解、不接受演算法提示，獨立提出演算法與正確性理由、Worst-Case Complexity，完成 C++17、測過正常和邊界並有具體紀錄。曾經解過不構成排除條件；僅有過往 AC 或筆記不能直接勾選。需在確認證據後才勾選；更新分類標題和全局計數。
+- **Pattern Mastery** 另外在 [coverage.md](coverage.md) 追蹤跨題遷移與陌生變形的獨立證據；單題 Verified 不代表整個 Pattern 已掌握。
 - 每日出題：優先未驗證題，按題型集中學習；同一題至少間隔完整 7 天，不為湊完成數而跳過能力驗證。
 - 記錄每次狀態變更時，可加上日期與相關筆記連結；已累積的練習史不必覆寫。
 
@@ -26,7 +27,7 @@
 
 | 類別 | Verified | 已有筆記、尚未獨立驗證 | 總數 |
 |---|---:|---:|---:|
-| Arrays & Hashing | 0 | 5 | 9 |
+| Arrays & Hashing | 1 | 4 | 9 |
 | Two Pointers | 0 | 0 | 5 |
 | Sliding Window | 0 | 2 | 6 |
 | Stack | 0 | 1 | 6 |
@@ -44,20 +45,20 @@
 | Intervals | 0 | 1 | 6 |
 | Math & Geometry | 0 | 3 | 8 |
 | Bit Manipulation | 0 | 0 | 7 |
-| **Total** | **0** | **26** | **150** |
+| **Total** | **1** | **25** | **150** |
 
 ---
 
-## Arrays & Hashing（0/9 Verified）
+## Arrays & Hashing（1/9 Verified）
 
 - [ ] [Contains Duplicate](https://neetcode.io/problems/duplicate-integer?list=neetcode150) · Easy · 未驗證
-- [ ] [Valid Anagram](https://neetcode.io/problems/is-anagram?list=neetcode150) · Easy · **無演算法提示／本地測試通過（2026-12-27，曾解過）**；[解題筆記](../problems/frequency-counting/valid_anagram.md)，待陌生題獨立驗證
+- [x] [Valid Anagram](https://neetcode.io/problems/is-anagram?list=neetcode150) · Easy · **Independent / Verified（2026-12-27，曾解過，本地測試通過，平台 AC 未確認）**；[解題筆記](../problems/frequency-counting/valid_anagram.md)
 - [ ] [Two Sum](https://neetcode.io/problems/two-integer-sum?list=neetcode150) · Easy · 未驗證
-- [ ] [Group Anagrams](https://neetcode.io/problems/anagram-groups?list=neetcode150) · Medium · **Minor Hint / AC（2026-12-20）**；[解題筆記](../problems/frequency-counting/group_anagrams.md)，待陌生變形獨立驗證
-- [ ] [Top K Frequent Elements](https://neetcode.io/problems/top-k-elements-in-list?list=neetcode150) · Medium · **Major Hint / AC（2026-12-22）**；[解題筆記](../problems/frequency-counting/top_k_frequent_elements.md)，核心轉換待陌生題獨立驗證
+- [ ] [Group Anagrams](https://neetcode.io/problems/anagram-groups?list=neetcode150) · Medium · **Minor Hint / AC（2026-12-20）**；[解題筆記](../problems/frequency-counting/group_anagrams.md)，待逐題獨立驗證；另以變形驗證遷移能力
+- [ ] [Top K Frequent Elements](https://neetcode.io/problems/top-k-elements-in-list?list=neetcode150) · Medium · **Major Hint / AC（2026-12-22）**；[解題筆記](../problems/frequency-counting/top_k_frequent_elements.md)，核心轉換待獨立驗證；另以陌生題驗證遷移能力
 - [ ] [Encode and Decode Strings](https://neetcode.io/problems/string-encode-and-decode?list=neetcode150) · Medium · 未驗證
 - [ ] [Product of Array Except Self](https://neetcode.io/problems/products-of-array-discluding-self?list=neetcode150) · Medium · 未驗證
-- [ ] [Valid Sudoku](https://neetcode.io/problems/valid-sudoku?list=neetcode150) · Medium · **Minor Hint / AC（2026-12-23）**；[解題筆記](../problems/frequency-counting/valid_sudoku.md)，曾解過，待陌生題獨立驗證；動態更新 Follow-up 經引導完成，本地測試通過
+- [ ] [Valid Sudoku](https://neetcode.io/problems/valid-sudoku?list=neetcode150) · Medium · **Minor Hint / AC（2026-12-23）**；[解題筆記](../problems/frequency-counting/valid_sudoku.md)，曾解過，本次仍有提示，待逐題獨立驗證；動態更新 Follow-up 經引導完成，本地測試通過
 - [ ] [Longest Consecutive Sequence](https://neetcode.io/problems/longest-consecutive-sequence?list=neetcode150) · Medium · **Minor Hint / AC（2026-12-25）**，[解題筆記](../problems/frequency-counting/longest_consecutive_sequence.md)，待獨立說明去重與雜湊最壞成本
 
 ## Two Pointers（0/5 Verified）

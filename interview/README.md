@@ -27,7 +27,7 @@
 - 以 NeetCode roadmap 分類為學習地圖，**按題型成組練習**；優先補未覆蓋／未驗證的基礎，不無目的每天跳換 Pattern。
 - 依現有 `coverage.md`、`sessions.md`、既有筆記與最近七天練習記錄選題；約 70% 補題型缺口、30% 以**題單內不同題**驗證曾經的弱點。不是每七天小樣本必須精準達成比例。
 - 主要用 Medium 驗證；必要時安排 Easy 建立前置技能，Hard 留到具備必要能力時。近期完整 7 天內不得重出同一題；已獨立掌握的題目不要機械重刷。
-- **掌握不等於看過或被引導寫出答案。** 需要在陌生題／變形上自行推導演算法、不變量、Worst-Case Complexity、正確 C++17 實作與正常／邊界測試，才標記 Verified。教師提供的完整 Code 不算獨立 AC。
+- **逐題 Verified 不等於 Pattern Mastery。** 不看題解、不接受演算法提示，自行推導演算法、不變量、Worst-Case Complexity、正確 C++17 實作與正常／邊界測試，才標記逐題 Verified。曾經解過的題仍可獨立驗證；教師提供的完整 Code 不算獨立 AC。Pattern Mastery 需另外以不同題目及陌生變形驗證跨題遷移能力。
 - 不因題單政策而刪除既有題外筆記或回訪事項（例如 LC 315）；但題外待回訪不自動優先於第一階段的核心題單。
 - 選題前確認該題確實屬於當前階段題單，並持續沿用下方的五步白板流程、提示分級、正式 Session Outcome 與 GitHub Commit 驗證規則。
 
@@ -51,8 +51,8 @@
 
 | Independence | 定義 |
 |---|---|
-| Independent | 遇到陌生題，未收到演算法 Hint，獨立完成正確 Code、複雜度與正確性說明。 |
-| Minor Hint | 只需釐清需求、輕微提醒或反例，之後能自行完成。 |
+| Independent | 不看題解、未收到演算法 Hint，獨立完成正確 Code、複雜度與正確性說明；曾解過不影響判定，中性需求釐清不算 Hint。 |
+| Minor Hint | 需要解法相關的輕微提醒、索引／狀態提示或引導性反例，之後能自行完成。 |
 | Major Hint | 面試官必須提供關鍵 Pattern、狀態表示、核心轉換或主要不變量才能繼續。 |
 | Unsolved | 給予提示後，仍無法完成正確解法。 |
 | In Progress | 尚未完成 Code／評估；不可冒充最後成績。 |
@@ -81,7 +81,7 @@ L4 Quality 獨立標記為 `Strong / Borderline / Weak / Not Assessed`。評分�
 - **相同題目至少間隔完整 7 天**；期間優先用相同弱點的不同變形進行練習。
 - 當場不提前揭露 Pattern、不主動給 Hint；糾正錯誤時給具體 Counterexample。分清楚 Conceptual Gap 與 Implementation Slip。
 - **解題結束才寫正式 Session Outcome。** 只有看到原始結果、提示程度與 Code 狀態，才決定 Independence；單純講出正確 Approach 不能標成 Independent AC。
-- `Verified` 需要在新題／陌生變形上獨立完成。某題 AC 不代表整個 Pattern 所有變形都已熟練。
+- `Verified` 是逐題的獨立完成證據，不要求首次看到題目；Minor Hint／Major Hint 不可勾選，日後獨立重做可重新評估。Pattern Mastery 是跨題遷移能力，須有陌生變形獨立完成的證據；某題 AC 或 Verified 不代表整個 Pattern 所有變形都已熟練。
 - 優先安排約 70% 尚未驗證的題型、30% 已知弱點的複習變形；依近期題目分布動態平衡，不必機械式每天符合比例。
 - 追蹤 Invariant／Tie-breaking／Overflow／Boundary，也追蹤完整流程是否漏步，例如 BFS／DFS 的 Discover → Mark/Create → Enqueue/Push → Process。
 - 每次同步時，依台灣時間整理最近七天的題號與日期，包含分支加練和已出未答的題。每題只留最近一次實際出題或練習日期。以訊息時間確認是否已滿七天，單純提及題號不刷新日期。移除過期日期不影響待回訪項目。

@@ -86,7 +86,7 @@ public:
 - 自行提出固定值域查表、合併掃描、Block 起點遍歷及 Block ID 公式。經提醒處理 Row、Column 跨 Block 狀態、數字與 Index 的差異及運算優先順序。
 - 使用者回報平台 AC，完整 C++17 實作正確。推廣複雜度 O(N²) 時間與空間皆自行回答。
 - 短 Dry Run：`(0,0)`、`(1,1)` 皆為 5，在 Block 0 發現重複。實作後測跨 Block 同 Row 的兩個 9，正確找出 `(0,4)` 的衝突，但口述時多次仍用數字值而非零基 Index；兩個 9 位於 `(0,0)` 與 `(3,3)` 則正確判為合法。
-- **Minor Hint / AC；L4 Quality：Borderline。** 核心推導較 LC347 獨立，索引疏漏出現在口述手跑而非最終程式。使用者亦提到曾解過這題，因此不得當作陌生題的獨立 Verified 證據。
+- **Minor Hint / AC；L4 Quality：Borderline。** 核心推導較 LC347 獨立，索引疏漏出現在口述手跑而非最終程式。曾解過並不構成排除條件；本次仍需索引提示，因此尚未達逐題 Verified，跨題遷移能力也待驗證。
 
 ## Follow-ups
 
