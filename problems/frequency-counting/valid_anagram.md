@@ -73,6 +73,27 @@ public:
 
 若字元不再限制於 26 個小寫英文字母，應依實際字元集合選擇計數方式。較大或稀疏的值域可使用 Hash Map，比較時需區分 Byte、Unicode Code Point 與使用者感知的字元；雜湊成本也不再像固定陣列般保證每次最壞 O(1)。
 
+### 任意 Unicode Code Point（UTF-8）
+
+先假設輸入為合法 UTF-8，以 Code Point 完全相同為比較基準。原本的 `unordered_map<char, int>` 只會數 Byte，而不是完整 Code Point；改用 `unordered_map<string, int>`，將一個 Code Point 的完整 UTF-8 編碼當作 Key。
+
+UTF-8 是變長編碼。第一個 Byte 的前綴決定本次需要取出的長度，後續 Byte 的前綴是 `10xxxxxx`。
+
+| 首 Byte 前綴 | Mask | 比較值 | 長度 |
+|---|---|---|---:|
+| `0xxxxxxx` | `0x80` | `0x00` | 1 |
+| `110xxxxx` | `0xE0` | `0xC0` | 2 |
+| `1110xxxx` | `0xF0` | `0xE0` | 3 |
+| `11110xxx` | `0xF8` | `0xF0` | 4 |
+
+我想到用 AND + Shift 去除 Don't-care Bits。例如兩個 Byte 的情況為 `((byte & 0b11100000) >> 5) == 0b110`，也可以直接比較 `(byte & 0b11100000) == 0b11000000`，不必 Shift。注意 `0b` 才是二進位常數，`0x` 是十六進位；讀取 Byte 時使用 `unsigned char`。
+
+假設已取得 `len`，就建立長度 `len` 的 String 作為 Key；掃描 `s` 時使用 `freq[s.substr(i, len)]++`，再執行 `i += len`。掃描 `t` 時減一，最後檢查所有頻率差是否為零。
+
+令 N = n + m（輸入 Byte 總數），d 為不同 Code Point 的數量。Key 最多 4 Bytes，擷取及單次 Hash 計算皆是 O(1)。平均時間 O(N)，大量 Hash Collision 時最壞 O(Nd)，上界 O(N²)；額外空間 O(d)（不計輸入副本）。若 d 受固定 Unicode 字元集合限制，則也可將該上限視為常數。若題目需要比較使用者感知的字元或正規化後的等價文字，另須釐清 Grapheme Cluster／Unicode Normalization 的規則，本次不處理。
+
+**面試結果（2026-12-28）：Minor Hint（口述）。** 自行提出 Hash Map、改以 String 為 Key、Bit Mask + Shift、依長度推進及碰撞時 O(N²) 的上界；經 UTF-8 變長編碼與前綴提示後完成推導，未獨立完成整段 C++17 Code 或測試。原題 Independent / Verified 不受影響。
+
 ## Related Problems
 
 - [[49] Group Anagrams](group_anagrams.md) — 將相同的頻率表示作為分組 Key。
