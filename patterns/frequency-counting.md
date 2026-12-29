@@ -43,6 +43,12 @@ for (char c : s) freq[c - 'a']++;
 
 ## Problems
 
+### [[1] Two Sum](../problems/frequency-counting/two_sum.md)
+**Complexity:** Average Time O(n), Worst-case Time O(n²), Space O(n)
+- **Trigger:** 找到一組和為目標值的相異索引，避免每次都重新搜尋另一個元素。
+- **Insight:** 把「還需要的值」映射到一個先前索引。查當前值，未命中才存入它的補數。
+- **Pitfall:** 唯一解仍可有重複鍵。`insert` 保留最早索引，先查再存避免同一索引配到自己。
+
 ### [[36] Valid Sudoku](../problems/frequency-counting/valid_sudoku.md)
 **Complexity:** Time O(N²), Space O(N²)（推廣至 N × N 棋盤）
 - **Trigger:** 在不同 Row、Column、Block 檢查固定值域內的重複數字。

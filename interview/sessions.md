@@ -8,6 +8,11 @@
 
 ## 待續追問
 
+### [238｜Product of Array Except Self](https://leetcode.com/problems/product-of-array-except-self/) · In Progress
+
+- **上次**　題敘提前透露解題方向。已說明半開區間及首尾初值，停在複雜度分析前，未實作或測試。
+- **下次**　間隔完整七天後，用中性題敘重新獨立推導，完成 C++17 與測試。
+
 ### [2563｜第 k 小的 Pair Sum](../problems/two-pointers/count_the_number_of_fair_pairs.md#follow-ups) · In Progress
 
 - **上次**　已經有 `F(t)` 能數出和不超過 `t` 的配對。對 `[1, 3, 5, 7]`，計數直接從 2 跳到 4，所以找第 3 小時等不到 `F(t) == 3`。
@@ -24,6 +29,11 @@
 - **下次**　不看範例，先用 `[5,2,6,1]`、`[2,2,1]` 解釋 `rightCount`、Tie-breaking 與 Original Index，再獨立寫完整 C++17 Merge Sort + Counting；測試重複值、排序／逆排序、單元素與剩餘區間回寫，說明 O(n log n) 保證。
 
 ## 換題驗證
+
+### [1｜Two Sum](../problems/frequency-counting/two_sum.md) · Minor Hint / AC
+
+- **上次**　自己想出先查再存的補數表。用 `[2,2,3,3]`、目標 `6` 才釐清唯一解仍可有重複鍵。原始 `insert` 保留第一筆。
+- **下次**　遇到配對題，先說明查詢前表裡有哪些索引，再依回傳要求證明同一個鍵需留一筆、次數或所有索引。
 
 ### [128｜Longest Consecutive Sequence](../problems/frequency-counting/longest_consecutive_sequence.md) · Minor Hint
 
@@ -91,8 +101,7 @@
 
 | 日期 | 題號 |
 |---|---|
-| 2026-12-28 | 242 |
+| 2026-12-29 | 1 |
+| 2026-12-28 | 238、271、242、217 |
 | 2026-12-25 | 128 |
 | 2026-12-23 | 36 |
-| 2026-12-22 | 347 |
-| 2026-12-20 | 49 |
