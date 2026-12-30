@@ -53,7 +53,7 @@
 
 - [ ] [Contains Duplicate](https://neetcode.io/problems/duplicate-integer?list=neetcode150) · Easy · 未驗證
 - [x] [Valid Anagram](https://neetcode.io/problems/is-anagram?list=neetcode150) · Easy · **Independent / Verified（2026-12-27，曾解過，本地測試通過，平台 AC 未確認）**；[解題筆記](../problems/frequency-counting/valid_anagram.md)；UTF-8 Follow-up（2026-12-28）Minor Hint／口述完成，未實作測試
-- [ ] [Two Sum](https://neetcode.io/problems/two-integer-sum?list=neetcode150) · Easy · **Minor Hint / AC（2026-12-29）** · [解題筆記](../problems/frequency-counting/two_sum.md) · 自行設計補數表，重複鍵的正確性說明經反例釐清，待獨立驗證。
+- [ ] [Two Sum](https://neetcode.io/problems/two-integer-sum?list=neetcode150) · Easy · **Minor Hint / AC（2026-12-29）** · [解題筆記](../problems/frequency-counting/two_sum.md) · 自行設計補數表，重複鍵的正確性說明經反例釐清，待獨立驗證。另見[配對計數追問](../problems/frequency-counting/two_sum.md#follow-ups)（2026-12-30，Minor Hint，修正版通過本地測試）。
 - [ ] [Group Anagrams](https://neetcode.io/problems/anagram-groups?list=neetcode150) · Medium · **Minor Hint / AC（2026-12-20）**；[解題筆記](../problems/frequency-counting/group_anagrams.md)，待逐題獨立驗證；另以變形驗證遷移能力
 - [ ] [Top K Frequent Elements](https://neetcode.io/problems/top-k-elements-in-list?list=neetcode150) · Medium · **Major Hint / AC（2026-12-22）**；[解題筆記](../problems/frequency-counting/top_k_frequent_elements.md)，核心轉換待獨立驗證；另以陌生題驗證遷移能力
 - [ ] [Encode and Decode Strings](https://neetcode.io/problems/string-encode-and-decode?list=neetcode150) · Medium · 未驗證
